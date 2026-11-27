@@ -1,0 +1,919 @@
+report_date,sl_no,item_raw,unit_raw,city,price_min,price_avg,price_max
+2026-11-26,1,Wheat Flour Bag,20 Kg,Islamabad,3666.67,3687.68,3733.33
+2026-11-26,1,Wheat Flour Bag,20 Kg,Rawalpindi,2550.0,3329.73,3733.33
+2026-11-26,1,Wheat Flour Bag,20 Kg,Gujranwala,2550.0,3169.35,3533.33
+2026-11-26,1,Wheat Flour Bag,20 Kg,Sialkot,2200.0,3016.96,3533.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Lahore,2550.0,2830.03,3533.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Faisalabad,2550.0,3089.11,3400.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Sargodha,2550.0,2824.95,3467.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Islamabad,260.0,274.83,290.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Rawalpindi,260.0,271.87,290.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Gujranwala,180.0,180.0,180.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Sialkot,160.0,160.0,160.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Lahore,220.0,228.47,240.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Faisalabad,220.0,233.14,240.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Sargodha,160.0,160.0,160.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Islamabad,160.0,178.64,200.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Rawalpindi,150.0,164.27,180.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Gujranwala,0.0,0.0,0.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Sialkot,0.0,0.0,0.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Lahore,0.0,0.0,0.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Faisalabad,160.0,160.0,160.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Sargodha,180.0,186.61,190.0
+2026-11-26,4,Bread plain (Small Size),Each,Islamabad,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Rawalpindi,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Gujranwala,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Sialkot,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Lahore,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Faisalabad,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Sargodha,100.0,100.0,100.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Islamabad,1450.0,1491.13,1550.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Rawalpindi,1450.0,1515.94,1600.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Gujranwala,1200.0,1200.0,1200.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Sialkot,1300.0,1300.0,1300.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Lahore,1200.0,1295.92,1400.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Faisalabad,1400.0,1432.57,1500.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Sargodha,1200.0,1200.0,1200.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Islamabad,2800.0,2853.49,3000.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Rawalpindi,2750.0,2803.07,2850.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Gujranwala,2600.0,2600.0,2600.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Sialkot,2500.0,2500.0,2500.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Lahore,2900.0,2928.23,3000.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Faisalabad,2400.0,2464.9,2600.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Sargodha,2200.0,2233.21,2250.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Islamabad,455.0,469.75,500.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Rawalpindi,460.0,467.65,475.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Gujranwala,452.0,452.0,452.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Sialkot,448.0,448.0,448.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Lahore,438.0,438.0,438.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Faisalabad,475.0,475.0,475.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Sargodha,450.0,451.66,455.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Islamabad,240.0,256.56,270.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Rawalpindi,220.0,244.34,260.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Gujranwala,220.0,220.0,220.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Sialkot,230.0,243.15,250.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Lahore,210.0,218.02,230.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Faisalabad,200.0,206.46,220.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Sargodha,170.0,176.6,180.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Islamabad,280.0,281.61,300.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Rawalpindi,250.0,271.7,300.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Gujranwala,240.0,240.0,240.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Sialkot,240.0,253.15,260.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Lahore,250.0,258.99,270.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Faisalabad,240.0,243.29,250.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Sargodha,230.0,236.62,240.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Islamabad,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Rawalpindi,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Gujranwala,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Sialkot,1180.0,1180.0,1180.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Lahore,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Faisalabad,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Sargodha,1150.0,1153.32,1160.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Islamabad,310.0,312.47,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Rawalpindi,310.0,311.97,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Gujranwala,310.0,316.63,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Sialkot,310.0,310.0,310.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Lahore,307.0,307.0,307.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Faisalabad,307.0,307.0,307.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Sargodha,307.0,307.0,307.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Islamabad,660.0,686.46,720.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Rawalpindi,660.0,678.6,700.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Gujranwala,540.0,543.31,550.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Sialkot,550.0,550.0,550.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Lahore,570.0,585.2,600.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Faisalabad,580.0,580.0,580.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Sargodha,500.0,500.0,500.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Islamabad,,,3140.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Rawalpindi,3140.0,3140.0,3140.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Gujranwala,3115.0,3115.0,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Sialkot,3101.0,3101.0,3101.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Lahore,3115.0,3115.0,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Faisalabad,3115.0,3115.0,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Sargodha,3140.0,3140.0,3140.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Islamabad,1620.0,1620.0,1620.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Rawalpindi,1620.0,1620.0,1620.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Gujranwala,1605.0,1605.0,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Sialkot,1599.16,1599.16,1599.16
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Lahore,1605.0,1605.0,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Faisalabad,1605.0,1605.0,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Sargodha,1580.0,1580.0,1580.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Islamabad,,,
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Rawalpindi,630.0,630.0,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Gujranwala,630.0,630.0,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Sialkot,625.0,625.0,625.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Lahore,630.0,630.0,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Faisalabad,625.0,625.0,625.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Sargodha,630.0,630.0,630.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Islamabad,200.0,224.08,260.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Rawalpindi,180.0,193.21,200.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Gujranwala,130.0,130.0,130.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Sialkot,100.0,114.47,150.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Lahore,140.0,153.82,180.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Faisalabad,100.0,109.14,130.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Sargodha,120.0,120.0,120.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Islamabad,290.0,313.78,340.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Rawalpindi,300.0,309.89,320.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Gujranwala,225.0,226.65,230.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Sialkot,260.0,260.0,260.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Lahore,240.0,245.19,250.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Faisalabad,230.0,249.1,280.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Sargodha,250.0,253.29,260.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Islamabad,370.0,396.27,430.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Rawalpindi,340.0,359.58,370.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Gujranwala,280.0,280.0,280.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Sialkot,370.0,370.0,370.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Lahore,300.0,308.97,320.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Faisalabad,340.0,346.54,360.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Sargodha,340.0,340.0,340.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Islamabad,480.0,514.68,540.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Rawalpindi,480.0,499.23,520.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Gujranwala,470.0,470.0,470.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Sialkot,500.0,500.0,500.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Lahore,470.0,485.17,500.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Faisalabad,440.0,453.23,460.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Sargodha,480.0,480.0,480.0
+2026-11-26,20,Pulse Gram,1 Kg,Islamabad,300.0,328.8,360.0
+2026-11-26,20,Pulse Gram,1 Kg,Rawalpindi,300.0,313.28,320.0
+2026-11-26,20,Pulse Gram,1 Kg,Gujranwala,280.0,280.0,280.0
+2026-11-26,20,Pulse Gram,1 Kg,Sialkot,290.0,290.0,290.0
+2026-11-26,20,Pulse Gram,1 Kg,Lahore,250.0,263.48,280.0
+2026-11-26,20,Pulse Gram,1 Kg,Faisalabad,250.0,253.29,260.0
+2026-11-26,20,Pulse Gram,1 Kg,Sargodha,280.0,280.0,280.0
+2026-11-26,21,Potatoes,1 Kg,Islamabad,60.0,81.97,120.0
+2026-11-26,21,Potatoes,1 Kg,Rawalpindi,50.0,79.81,110.0
+2026-11-26,21,Potatoes,1 Kg,Gujranwala,70.0,70.0,70.0
+2026-11-26,21,Potatoes,1 Kg,Sialkot,70.0,70.0,70.0
+2026-11-26,21,Potatoes,1 Kg,Lahore,60.0,78.49,130.0
+2026-11-26,21,Potatoes,1 Kg,Faisalabad,50.0,53.13,60.0
+2026-11-26,21,Potatoes,1 Kg,Sargodha,40.0,52.41,90.0
+2026-11-26,22,Onions,1 Kg,Islamabad,160.0,180.16,200.0
+2026-11-26,22,Onions,1 Kg,Rawalpindi,140.0,159.76,170.0
+2026-11-26,22,Onions,1 Kg,Gujranwala,150.0,150.0,150.0
+2026-11-26,22,Onions,1 Kg,Sialkot,150.0,150.0,150.0
+2026-11-26,22,Onions,1 Kg,Lahore,130.0,137.84,160.0
+2026-11-26,22,Onions,1 Kg,Faisalabad,150.0,150.0,150.0
+2026-11-26,22,Onions,1 Kg,Sargodha,130.0,136.58,140.0
+2026-11-26,23,Tomatoes,1 Kg,Islamabad,150.0,172.71,200.0
+2026-11-26,23,Tomatoes,1 Kg,Rawalpindi,125.0,155.41,170.0
+2026-11-26,23,Tomatoes,1 Kg,Gujranwala,130.0,136.58,140.0
+2026-11-26,23,Tomatoes,1 Kg,Sialkot,100.0,112.92,120.0
+2026-11-26,23,Tomatoes,1 Kg,Lahore,110.0,123.6,140.0
+2026-11-26,23,Tomatoes,1 Kg,Faisalabad,140.0,146.59,150.0
+2026-11-26,23,Tomatoes,1 Kg,Sargodha,120.0,120.0,120.0
+2026-11-26,24,Sugar Refined,1 Kg,Islamabad,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Rawalpindi,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Gujranwala,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Sialkot,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Lahore,140.0,144.03,150.0
+2026-11-26,24,Sugar Refined,1 Kg,Faisalabad,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Sargodha,140.0,140.0,140.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Islamabad,250.0,267.97,290.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Rawalpindi,250.0,255.93,270.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Gujranwala,220.0,220.0,220.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Sialkot,200.0,203.28,210.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Lahore,230.0,238.02,250.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Faisalabad,220.0,226.47,240.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Sargodha,200.0,200.0,200.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Islamabad,,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Rawalpindi,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Gujranwala,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Sialkot,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Lahore,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Faisalabad,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Sargodha,60.0,60.0,60.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Islamabad,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Rawalpindi,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Gujranwala,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Sialkot,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Lahore,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Faisalabad,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Sargodha,380.0,380.0,380.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Islamabad,380.0,538.67,700.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Rawalpindi,370.0,488.1,570.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Gujranwala,500.0,516.14,550.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Sialkot,200.0,327.98,420.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Lahore,320.0,408.08,590.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Faisalabad,350.0,365.93,400.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Sargodha,500.0,500.0,500.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Islamabad,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Rawalpindi,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Gujranwala,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Sialkot,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Lahore,469.4,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Faisalabad,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Sargodha,469.41,469.41,469.41
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Islamabad,350.0,354.07,380.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Rawalpindi,300.0,339.27,400.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Gujranwala,450.0,450.0,450.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Sialkot,370.0,370.0,370.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Lahore,300.0,317.94,330.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Faisalabad,300.0,332.47,350.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Sargodha,300.0,300.0,300.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Islamabad,220.0,241.4,260.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Rawalpindi,200.0,220.86,250.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Gujranwala,160.0,160.0,160.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Sialkot,220.0,226.62,230.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Lahore,180.0,194.6,210.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Faisalabad,180.0,193.1,200.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Sargodha,150.0,150.0,150.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Islamabad,70.0,73.19,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Rawalpindi,70.0,71.89,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Gujranwala,70.0,70.0,70.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Sialkot,60.0,60.0,60.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Lahore,70.0,75.49,90.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Faisalabad,60.0,66.49,70.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Sargodha,60.0,66.49,70.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Islamabad,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Rawalpindi,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Gujranwala,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Sialkot,260.0,260.0,260.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Lahore,270.0,270.0,270.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Faisalabad,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Sargodha,250.0,250.0,250.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Islamabad,750.0,773.97,800.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Rawalpindi,730.0,775.66,800.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Gujranwala,700.0,700.0,700.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Sialkot,700.0,700.0,700.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Lahore,850.0,850.0,850.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Faisalabad,650.0,659.85,680.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Sargodha,700.0,700.0,700.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Islamabad,730.0,766.02,820.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Rawalpindi,680.0,744.02,800.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Gujranwala,600.0,600.0,600.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Sialkot,550.0,550.0,550.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Lahore,430.0,464.01,490.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Faisalabad,850.0,866.35,900.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Sargodha,800.0,800.0,800.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Islamabad,630.0,662.12,700.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Rawalpindi,580.0,634.78,670.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Gujranwala,748.0,748.0,748.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Sialkot,700.0,700.0,700.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Lahore,805.0,830.51,850.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Faisalabad,650.0,666.26,700.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Sargodha,714.0,714.0,714.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Islamabad,450.0,478.06,540.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Rawalpindi,420.0,472.49,550.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Gujranwala,250.0,250.0,250.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Sialkot,300.0,300.0,300.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Lahore,400.0,424.98,450.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Faisalabad,350.0,350.0,350.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Sargodha,400.0,400.0,400.0
+2026-11-26,38,Gents Sandal Bata,Pair,Islamabad,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Rawalpindi,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Gujranwala,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Sialkot,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Lahore,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Faisalabad,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Sargodha,2499.0,2499.0,2499.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Islamabad,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Rawalpindi,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Gujranwala,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Sialkot,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Lahore,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Faisalabad,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Sargodha,699.0,699.0,699.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Islamabad,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Rawalpindi,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Gujranwala,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Sialkot,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Lahore,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Faisalabad,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Sargodha,1499.0,1499.0,1499.0
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Islamabad,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Rawalpindi,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Gujranwala,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Sialkot,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Lahore,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Faisalabad,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Sargodha,7.76,7.76,7.76
+2026-11-26,42,Gas Charges for Q1,MMBTU,Islamabad,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Rawalpindi,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Gujranwala,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Sialkot,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Lahore,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Faisalabad,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Sargodha,2566.5,2566.5,2566.5
+2026-11-26,43,Firewood Whole,40 Kg,Islamabad,2000.0,2289.99,2500.0
+2026-11-26,43,Firewood Whole,40 Kg,Rawalpindi,1600.0,1850.24,2050.0
+2026-11-26,43,Firewood Whole,40 Kg,Gujranwala,1900.0,1932.77,2000.0
+2026-11-26,43,Firewood Whole,40 Kg,Sialkot,1600.0,1600.0,1600.0
+2026-11-26,43,Firewood Whole,40 Kg,Lahore,1900.0,1999.45,2050.0
+2026-11-26,43,Firewood Whole,40 Kg,Faisalabad,1800.0,1800.0,1800.0
+2026-11-26,43,Firewood Whole,40 Kg,Sargodha,1500.0,1533.15,1550.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Islamabad,270.0,276.63,280.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Rawalpindi,240.0,260.4,280.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Gujranwala,550.0,550.0,550.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Sialkot,575.0,575.0,575.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Lahore,550.0,550.0,550.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Faisalabad,400.0,400.0,400.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Sargodha,550.0,550.0,550.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Islamabad,150.0,150.81,160.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Rawalpindi,150.0,153.26,160.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Gujranwala,140.0,143.26,150.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Sialkot,140.0,143.26,150.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Lahore,150.0,150.0,150.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Faisalabad,140.0,140.0,140.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Sargodha,150.0,150.0,150.0
+2026-11-26,46,Match Box,Each,Islamabad,6.0,6.0,6.0
+2026-11-26,46,Match Box,Each,Rawalpindi,6.0,6.06,7.0
+2026-11-26,46,Match Box,Each,Gujranwala,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Sialkot,6.0,6.0,6.0
+2026-11-26,46,Match Box,Each,Lahore,6.0,6.95,7.0
+2026-11-26,46,Match Box,Each,Faisalabad,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Sargodha,6.0,6.0,6.0
+2026-11-26,47,Petrol Super,Per Litre,Islamabad,315.49,315.49,315.49
+2026-11-26,47,Petrol Super,Per Litre,Rawalpindi,314.93,315.37,315.49
+2026-11-26,47,Petrol Super,Per Litre,Gujranwala,316.25,316.25,316.25
+2026-11-26,47,Petrol Super,Per Litre,Sialkot,317.0,317.0,317.0
+2026-11-26,47,Petrol Super,Per Litre,Lahore,314.0,314.0,314.0
+2026-11-26,47,Petrol Super,Per Litre,Faisalabad,315.38,315.38,315.38
+2026-11-26,47,Petrol Super,Per Litre,Sargodha,317.38,317.38,317.38
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Islamabad,349.49,349.49,349.49
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Rawalpindi,348.64,349.35,349.49
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Gujranwala,350.25,350.25,350.25
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Sialkot,350.5,350.5,350.5
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Lahore,348.0,348.0,348.0
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Faisalabad,349.38,349.38,349.38
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Sargodha,351.38,351.38,351.38
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Islamabad,6450.0,6493.68,6550.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Rawalpindi,6350.0,6426.51,6500.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Gujranwala,5835.0,5835.0,5835.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Sialkot,5835.0,5911.79,6068.4
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Lahore,5601.6,5673.56,5718.3
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Faisalabad,5600.0,5600.0,5600.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Sargodha,5400.0,5400.0,5400.0
+2026-11-26,50,Telephone Call Charges,Per Minu,Islamabad,,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Rawalpindi,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Gujranwala,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Sialkot,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Lahore,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Faisalabad,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Sargodha,1.79,1.79,1.79
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Islamabad,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Rawalpindi,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Gujranwala,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Sialkot,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Lahore,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Faisalabad,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Sargodha,136.02,136.02,136.02
+2026-11-26,1,Wheat Flour Bag,20 Kg,Multan,2550.0,2730.7,3266.66
+2026-11-26,1,Wheat Flour Bag,20 Kg,Bahawalpur,3380.0,3380.0,3380.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Karachi,3350.0,3426.81,3600.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Hyderabad,3700.0,3749.73,3800.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Sukkur,3440.0,3440.0,3440.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Larkana,3500.0,3539.89,3560.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Peshawar,2520.0,3360.91,3750.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Multan,180.0,193.1,200.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Bahawalpur,210.0,210.0,210.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Karachi,270.0,283.54,300.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Hyderabad,200.0,213.12,220.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Sukkur,200.0,200.0,200.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Larkana,230.0,236.62,240.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Peshawar,220.0,222.18,230.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Multan,130.0,140.92,150.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Bahawalpur,190.0,196.61,200.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Karachi,160.0,175.45,190.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Hyderabad,120.0,123.24,130.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Sukkur,130.0,133.25,140.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Larkana,110.0,116.57,120.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Peshawar,130.0,134.35,140.0
+2026-11-26,4,Bread plain (Small Size),Each,Multan,130.0,130.0,130.0
+2026-11-26,4,Bread plain (Small Size),Each,Bahawalpur,110.0,113.24,120.0
+2026-11-26,4,Bread plain (Small Size),Each,Karachi,140.0,140.0,140.0
+2026-11-26,4,Bread plain (Small Size),Each,Hyderabad,140.0,140.0,140.0
+2026-11-26,4,Bread plain (Small Size),Each,Sukkur,130.0,134.91,140.0
+2026-11-26,4,Bread plain (Small Size),Each,Larkana,110.0,116.57,120.0
+2026-11-26,4,Bread plain (Small Size),Each,Peshawar,120.0,120.0,120.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Multan,1250.0,1299.79,1350.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Bahawalpur,1100.0,1116.42,1150.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Karachi,1400.0,1470.13,1600.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Hyderabad,1250.0,1291.53,1300.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Sukkur,1200.0,1200.0,1200.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Larkana,1200.0,1265.77,1300.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Peshawar,1100.0,1274.41,1400.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Multan,2500.0,2555.29,2600.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Bahawalpur,2200.0,2266.17,2300.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Karachi,2400.0,2585.94,3000.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Hyderabad,2350.0,2412.23,2500.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Sukkur,2000.0,2000.0,2000.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Larkana,2000.0,2131.2,2200.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Peshawar,2100.0,2347.75,2600.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Multan,455.0,455.0,455.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Bahawalpur,415.0,418.33,420.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Karachi,470.0,476.6,500.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Hyderabad,450.0,456.21,470.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Sukkur,460.0,460.0,460.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Larkana,490.0,493.31,500.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Peshawar,475.0,475.0,475.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Multan,200.0,209.95,220.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Bahawalpur,180.0,186.43,200.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Karachi,240.0,240.0,240.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Hyderabad,230.0,230.0,230.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Sukkur,200.0,200.0,200.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Larkana,240.0,243.29,250.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Peshawar,250.0,267.58,280.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Multan,250.0,255.51,260.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Bahawalpur,220.0,220.0,220.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Karachi,360.0,364.06,400.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Hyderabad,320.0,326.53,340.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Sukkur,240.0,240.0,240.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Larkana,280.0,286.51,300.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Peshawar,270.0,283.18,300.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Multan,1144.0,1144.0,1144.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Bahawalpur,1130.0,1130.0,1130.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Karachi,1120.0,1145.7,1160.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Hyderabad,1190.0,1196.66,1200.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Sukkur,1150.0,1150.0,1150.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Larkana,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Peshawar,1100.0,1100.0,1100.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Multan,290.0,297.75,300.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Bahawalpur,295.0,295.0,295.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Karachi,310.0,315.25,330.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Hyderabad,300.0,308.18,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Sukkur,320.0,320.0,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Larkana,280.0,293.18,300.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Peshawar,290.0,316.41,330.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Multan,570.0,576.65,580.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Bahawalpur,570.0,570.0,570.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Karachi,520.0,577.25,660.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Hyderabad,500.0,508.24,520.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Sukkur,480.0,480.0,480.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Larkana,600.0,600.0,600.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Peshawar,600.0,638.65,650.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Multan,,,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Bahawalpur,3109.0,3109.0,3109.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Karachi,3090.0,3113.48,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Hyderabad,3090.0,3090.0,3090.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Sukkur,3090.0,3090.0,3090.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Larkana,3110.0,3110.0,3110.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Peshawar,3090.0,3090.0,3090.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Multan,1620.0,1620.0,1620.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Bahawalpur,1620.0,1620.0,1620.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Karachi,1580.0,1603.47,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Hyderabad,1605.0,1605.0,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Sukkur,1580.0,1580.0,1580.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Larkana,1580.0,1580.0,1580.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Peshawar,1580.0,1580.0,1580.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Multan,,,
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Bahawalpur,625.0,625.0,625.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Karachi,625.0,628.94,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Hyderabad,625.0,625.0,625.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Sukkur,610.0,610.0,610.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Larkana,625.0,625.0,625.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Peshawar,625.0,625.0,625.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Multan,150.0,165.01,180.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Bahawalpur,100.0,121.64,150.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Karachi,80.0,113.82,150.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Hyderabad,80.0,92.93,100.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Sukkur,100.0,100.0,100.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Larkana,80.0,86.18,100.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Peshawar,120.0,139.42,150.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Multan,290.0,295.51,300.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Bahawalpur,240.0,243.29,250.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Karachi,260.0,278.78,320.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Hyderabad,240.0,249.05,260.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Sukkur,260.0,260.0,260.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Larkana,280.0,280.0,280.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Peshawar,250.0,264.19,280.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Multan,380.0,391.01,400.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Bahawalpur,290.0,296.63,300.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Karachi,320.0,357.02,400.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Hyderabad,300.0,308.18,320.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Sukkur,400.0,400.0,400.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Larkana,400.0,412.91,440.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Peshawar,320.0,335.32,350.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Multan,490.0,508.79,520.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Bahawalpur,390.0,396.56,410.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Karachi,440.0,468.74,520.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Hyderabad,440.0,443.31,450.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Sukkur,420.0,420.0,420.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Larkana,480.0,486.58,500.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Peshawar,470.0,486.44,500.0
+2026-11-26,20,Pulse Gram,1 Kg,Multan,320.0,323.3,330.0
+2026-11-26,20,Pulse Gram,1 Kg,Bahawalpur,260.0,266.5,280.0
+2026-11-26,20,Pulse Gram,1 Kg,Karachi,300.0,317.94,340.0
+2026-11-26,20,Pulse Gram,1 Kg,Hyderabad,290.0,302.39,320.0
+2026-11-26,20,Pulse Gram,1 Kg,Sukkur,300.0,300.0,300.0
+2026-11-26,20,Pulse Gram,1 Kg,Larkana,300.0,300.0,300.0
+2026-11-26,20,Pulse Gram,1 Kg,Peshawar,340.0,352.1,370.0
+2026-11-26,21,Potatoes,1 Kg,Multan,60.0,75.6,120.0
+2026-11-26,21,Potatoes,1 Kg,Bahawalpur,30.0,39.15,50.0
+2026-11-26,21,Potatoes,1 Kg,Karachi,40.0,68.21,80.0
+2026-11-26,21,Potatoes,1 Kg,Hyderabad,30.0,38.62,40.0
+2026-11-26,21,Potatoes,1 Kg,Sukkur,50.0,50.0,50.0
+2026-11-26,21,Potatoes,1 Kg,Larkana,30.0,43.8,80.0
+2026-11-26,21,Potatoes,1 Kg,Peshawar,50.0,55.33,60.0
+2026-11-26,22,Onions,1 Kg,Multan,110.0,127.27,140.0
+2026-11-26,22,Onions,1 Kg,Bahawalpur,100.0,106.27,120.0
+2026-11-26,22,Onions,1 Kg,Karachi,120.0,136.29,160.0
+2026-11-26,22,Onions,1 Kg,Hyderabad,70.0,80.2,100.0
+2026-11-26,22,Onions,1 Kg,Sukkur,100.0,100.0,100.0
+2026-11-26,22,Onions,1 Kg,Larkana,90.0,96.55,100.0
+2026-11-26,22,Onions,1 Kg,Peshawar,140.0,146.59,150.0
+2026-11-26,23,Tomatoes,1 Kg,Multan,110.0,122.99,140.0
+2026-11-26,23,Tomatoes,1 Kg,Bahawalpur,80.0,92.83,100.0
+2026-11-26,23,Tomatoes,1 Kg,Karachi,70.0,90.51,120.0
+2026-11-26,23,Tomatoes,1 Kg,Hyderabad,60.0,75.54,80.0
+2026-11-26,23,Tomatoes,1 Kg,Sukkur,100.0,100.0,100.0
+2026-11-26,23,Tomatoes,1 Kg,Larkana,80.0,83.2,90.0
+2026-11-26,23,Tomatoes,1 Kg,Peshawar,100.0,118.38,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Multan,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Bahawalpur,140.0,141.65,145.0
+2026-11-26,24,Sugar Refined,1 Kg,Karachi,135.0,140.4,150.0
+2026-11-26,24,Sugar Refined,1 Kg,Hyderabad,135.0,136.9,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Sukkur,130.0,130.0,130.0
+2026-11-26,24,Sugar Refined,1 Kg,Larkana,140.0,140.0,140.0
+2026-11-26,24,Sugar Refined,1 Kg,Peshawar,140.0,143.26,150.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Multan,230.0,241.04,250.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Bahawalpur,160.0,169.8,180.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Karachi,240.0,262.53,280.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Hyderabad,220.0,237.42,240.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Sukkur,180.0,180.0,180.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Larkana,180.0,186.43,200.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Peshawar,250.0,257.62,270.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Multan,,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Bahawalpur,60.0,63.16,70.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Karachi,60.0,67.01,80.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Hyderabad,60.0,63.16,70.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Sukkur,60.0,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Larkana,70.0,70.0,70.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Peshawar,60.0,60.0,60.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Multan,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Bahawalpur,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Karachi,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Hyderabad,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Sukkur,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Larkana,320.0,320.0,320.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Peshawar,380.0,380.0,380.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Multan,450.0,482.74,520.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Bahawalpur,300.0,337.37,400.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Karachi,320.0,405.33,480.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Hyderabad,280.0,298.93,320.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Sukkur,400.0,400.0,400.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Larkana,300.0,338.77,360.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Peshawar,250.0,474.31,600.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Multan,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Bahawalpur,447.0,447.0,447.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Karachi,469.41,469.42,469.42
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Hyderabad,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Sukkur,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Larkana,469.41,469.41,469.41
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Peshawar,469.4,469.41,469.41
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Multan,300.0,325.91,350.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Bahawalpur,300.0,309.68,330.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Karachi,300.0,373.12,450.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Hyderabad,320.0,329.7,350.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Sukkur,200.0,200.0,200.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Larkana,250.0,282.31,300.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Peshawar,300.0,300.0,300.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Multan,150.0,157.72,160.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Bahawalpur,170.0,173.27,180.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Karachi,170.0,190.93,200.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Hyderabad,170.0,177.45,180.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Sukkur,160.0,160.0,160.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Larkana,150.0,169.39,180.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Peshawar,150.0,151.08,160.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Multan,80.0,80.0,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Bahawalpur,50.0,50.0,50.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Karachi,70.0,70.85,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Hyderabad,70.0,74.83,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Sukkur,70.0,70.0,70.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Larkana,70.0,76.52,80.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Peshawar,50.0,56.46,60.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Multan,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Bahawalpur,240.0,240.0,240.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Karachi,250.0,254.5,260.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Hyderabad,250.0,253.29,260.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Sukkur,260.0,260.0,260.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Larkana,240.0,240.0,240.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Peshawar,270.0,270.0,270.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Multan,800.0,800.0,800.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Bahawalpur,780.0,793.28,800.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Karachi,700.0,758.34,800.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Hyderabad,600.0,606.59,620.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Sukkur,500.0,500.0,500.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Larkana,600.0,646.33,750.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Peshawar,800.0,800.0,800.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Multan,480.0,520.7,535.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Bahawalpur,580.0,586.59,600.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Karachi,600.0,719.31,800.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Hyderabad,580.0,603.23,620.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Sukkur,350.0,350.0,350.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Larkana,450.0,482.74,500.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Peshawar,800.0,800.0,800.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Multan,793.93,793.93,793.93
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Bahawalpur,816.66,818.89,820.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Karachi,700.0,725.33,750.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Hyderabad,580.0,599.94,620.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Sukkur,550.0,550.0,550.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Larkana,600.0,632.89,650.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Peshawar,850.0,888.64,900.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Multan,300.0,327.54,350.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Bahawalpur,300.0,300.0,300.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Karachi,350.0,389.48,450.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Hyderabad,300.0,319.58,340.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Sukkur,200.0,206.46,220.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Larkana,350.0,382.59,400.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Peshawar,300.0,300.0,300.0
+2026-11-26,38,Gents Sandal Bata,Pair,Multan,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Bahawalpur,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Karachi,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Hyderabad,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Sukkur,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Larkana,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Peshawar,2499.0,2499.0,2499.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Multan,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Bahawalpur,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Karachi,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Hyderabad,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Sukkur,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Larkana,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Peshawar,699.0,699.0,699.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Multan,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Bahawalpur,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Karachi,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Hyderabad,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Sukkur,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Larkana,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Peshawar,1499.0,1499.0,1499.0
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Multan,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Bahawalpur,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Karachi,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Hyderabad,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Sukkur,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Larkana,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Peshawar,7.76,7.76,7.76
+2026-11-26,42,Gas Charges for Q1,MMBTU,Multan,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Bahawalpur,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Karachi,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Hyderabad,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Sukkur,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Larkana,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Peshawar,2566.5,2566.5,2566.5
+2026-11-26,43,Firewood Whole,40 Kg,Multan,1800.0,1808.24,1850.0
+2026-11-26,43,Firewood Whole,40 Kg,Bahawalpur,1600.0,1632.66,1700.0
+2026-11-26,43,Firewood Whole,40 Kg,Karachi,1300.0,1395.13,1500.0
+2026-11-26,43,Firewood Whole,40 Kg,Hyderabad,1450.0,1499.86,1550.0
+2026-11-26,43,Firewood Whole,40 Kg,Sukkur,1200.0,1200.0,1200.0
+2026-11-26,43,Firewood Whole,40 Kg,Larkana,1350.0,1383.13,1400.0
+2026-11-26,43,Firewood Whole,40 Kg,Peshawar,1050.0,1329.77,1700.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Multan,575.0,575.0,575.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Bahawalpur,260.0,272.7,300.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Karachi,350.0,350.0,350.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Hyderabad,450.0,450.0,450.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Sukkur,350.0,350.0,350.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Larkana,370.0,370.0,370.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Peshawar,350.0,350.0,350.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Multan,140.0,140.0,140.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Bahawalpur,140.0,140.0,140.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Karachi,150.0,150.0,150.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Hyderabad,140.0,140.0,140.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Sukkur,150.0,150.0,150.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Larkana,138.0,140.98,142.5
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Peshawar,145.0,148.31,150.0
+2026-11-26,46,Match Box,Each,Multan,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Bahawalpur,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Karachi,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Hyderabad,6.0,6.65,7.0
+2026-11-26,46,Match Box,Each,Sukkur,6.0,6.0,6.0
+2026-11-26,46,Match Box,Each,Larkana,7.0,7.0,7.0
+2026-11-26,46,Match Box,Each,Peshawar,7.0,7.0,7.0
+2026-11-26,47,Petrol Super,Per Litre,Multan,315.38,315.7,316.27
+2026-11-26,47,Petrol Super,Per Litre,Bahawalpur,317.18,317.52,317.82
+2026-11-26,47,Petrol Super,Per Litre,Karachi,315.38,315.38,315.38
+2026-11-26,47,Petrol Super,Per Litre,Hyderabad,317.68,317.88,318.48
+2026-11-26,47,Petrol Super,Per Litre,Sukkur,315.0,315.47,315.56
+2026-11-26,47,Petrol Super,Per Litre,Larkana,316.72,316.72,316.72
+2026-11-26,47,Petrol Super,Per Litre,Peshawar,315.4,315.4,315.4
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Multan,349.35,349.72,350.55
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Bahawalpur,351.18,351.18,351.18
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Karachi,349.38,349.38,349.38
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Hyderabad,351.68,351.89,352.4
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Sukkur,349.56,349.56,349.56
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Larkana,350.72,350.72,350.72
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Peshawar,349.4,349.4,349.4
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Multan,5485.0,5587.1,5600.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Bahawalpur,6000.0,6328.87,6500.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Karachi,4785.0,4907.22,5018.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Hyderabad,5018.1,5153.62,5251.5
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Sukkur,5130.0,5130.0,5130.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Larkana,5300.0,5333.28,5350.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Peshawar,5193.3,5424.4,5601.6
+2026-11-26,50,Telephone Call Charges,Per Minu,Multan,,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Bahawalpur,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Karachi,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Hyderabad,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Sukkur,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Larkana,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Peshawar,1.79,1.79,1.79
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Multan,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Bahawalpur,116.17,116.17,116.17
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Karachi,136.0,136.0,136.0
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Hyderabad,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Sukkur,136.0,136.0,136.0
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Larkana,118.6,118.6,118.6
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Peshawar,129.08,129.08,129.08
+2026-11-26,1,Wheat Flour Bag,20 Kg,Bannu,3600.0,3600.0,3600.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Quetta,3570.0,3584.99,3600.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,Khuzdar,3200.0,3200.0,3200.0
+2026-11-26,1,Wheat Flour Bag,20 Kg,National,2200.0,3277.56,3800.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Bannu,160.0,160.0,160.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Quetta,300.0,309.93,320.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,Khuzdar,240.0,246.62,250.0
+2026-11-26,2,Rice Basmati Broken (Average Qua,li1ty K)g,National,160.0,218.24,320.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Bannu,160.0,166.6,170.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Quetta,150.0,159.87,170.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,Khuzdar,150.0,150.0,150.0
+2026-11-26,3,Rice IRRI-6/9 (Sindh/Punjab),1 Kg,National,110.0,154.4,200.0
+2026-11-26,4,Bread plain (Small Size),Each,Bannu,100.0,100.0,100.0
+2026-11-26,4,Bread plain (Small Size),Each,Quetta,140.0,140.0,140.0
+2026-11-26,4,Bread plain (Small Size),Each,Khuzdar,120.0,120.0,120.0
+2026-11-26,4,Bread plain (Small Size),Each,National,100.0,124.96,140.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Bannu,1000.0,1032.28,1100.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Quetta,1200.0,1274.1,1350.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,Khuzdar,1300.0,1300.0,1300.0
+2026-11-26,5,Beef with Bone (Average Quality),1 Kg,National,1000.0,1285.66,1600.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Bannu,1800.0,1800.0,1800.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Quetta,2200.0,2348.05,2500.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,Khuzdar,2200.0,2395.71,2500.0
+2026-11-26,6,Mutton (Average Quality),1 Kg,National,1800.0,2407.54,3000.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Bannu,465.0,465.0,465.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Quetta,450.0,461.62,470.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,Khuzdar,570.0,570.0,570.0
+2026-11-26,7,Chicken Farm Broiler (Live),1 Kg,National,415.0,465.73,570.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Bannu,180.0,193.1,200.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Quetta,220.0,220.0,220.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,Khuzdar,220.0,226.47,240.0
+2026-11-26,8,Milk fresh (Un-boiled),1 Ltr,National,170.0,221.11,280.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Bannu,200.0,213.12,220.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Quetta,240.0,240.0,240.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,Khuzdar,240.0,240.0,240.0
+2026-11-26,9,Curd (Dahi) Loose,1 Kg,National,200.0,259.63,400.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Bannu,1100.0,1100.0,1100.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Quetta,1175.0,1177.5,1180.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,Khuzdar,1170.0,1170.0,1170.0
+2026-11-26,10,Powdered Milk NIDO 390 gm Polyb,aEgach,National,1100.0,1131.69,1200.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Bannu,300.0,306.52,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Quetta,290.0,304.85,320.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,Khuzdar,340.0,343.3,350.0
+2026-11-26,11,Eggs Hen (Farm),1 Dozen,National,280.0,309.96,350.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Bannu,500.0,500.0,500.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Quetta,590.0,604.9,620.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,Khuzdar,600.0,600.0,600.0
+2026-11-26,12,Mustard Oil (Average Quality),1 Kg,National,480.0,572.41,720.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Bannu,,,3100.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Quetta,3115.0,3115.0,3115.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,Khuzdar,3090.0,3090.0,3090.0
+2026-11-26,13,Cooking Oil DALDA or Other Similar,EBaracnhd (S,National,3090.0,3111.04,3140.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Bannu,1550.0,1550.0,1550.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Quetta,1605.0,1605.0,1605.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,Khuzdar,1580.0,1580.0,1580.0
+2026-11-26,14,Vegetable Ghee DALDA/HABIB 2.5,kEga cThin,National,1550.0,1597.39,1620.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Bannu,,,
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Quetta,630.0,630.0,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,Khuzdar,630.0,630.0,630.0
+2026-11-26,15,Vegetable Ghee DALDA/HABIB or,OEthaecrh sup,National,600.0,625.18,630.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Bannu,130.0,130.0,130.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Quetta,80.0,87.89,100.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,Khuzdar,150.0,150.0,150.0
+2026-11-26,16,Bananas (Kela) Local,1 Dozen,National,80.0,126.82,260.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Bannu,270.0,270.0,270.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Quetta,290.0,299.93,310.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,Khuzdar,260.0,282.81,300.0
+2026-11-26,17,Pulse Masoor (Washed),1 Kg,National,225.0,268.42,340.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Bannu,300.0,300.0,300.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Quetta,410.0,419.95,430.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,Khuzdar,380.0,393.22,400.0
+2026-11-26,18,Pulse Moong (Washed),1 Kg,National,280.0,351.2,440.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Bannu,460.0,460.0,460.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Quetta,490.0,499.96,510.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,Khuzdar,480.0,486.58,500.0
+2026-11-26,19,Pulse Mash (Washed),1 Kg,National,390.0,473.03,540.0
+2026-11-26,20,Pulse Gram,1 Kg,Bannu,320.0,320.0,320.0
+2026-11-26,20,Pulse Gram,1 Kg,Quetta,340.0,349.94,360.0
+2026-11-26,20,Pulse Gram,1 Kg,Khuzdar,300.0,315.82,350.0
+2026-11-26,20,Pulse Gram,1 Kg,National,250.0,302.06,370.0
+2026-11-26,21,Potatoes,1 Kg,Bannu,30.0,33.02,40.0
+2026-11-26,21,Potatoes,1 Kg,Quetta,50.0,57.1,70.0
+2026-11-26,21,Potatoes,1 Kg,Khuzdar,80.0,80.0,80.0
+2026-11-26,21,Potatoes,1 Kg,National,30.0,58.17,130.0
+2026-11-26,22,Onions,1 Kg,Bannu,140.0,140.0,140.0
+2026-11-26,22,Onions,1 Kg,Quetta,130.0,144.68,160.0
+2026-11-26,22,Onions,1 Kg,Khuzdar,150.0,150.0,150.0
+2026-11-26,22,Onions,1 Kg,National,70.0,132.28,200.0
+2026-11-26,23,Tomatoes,1 Kg,Bannu,100.0,100.0,100.0
+2026-11-26,23,Tomatoes,1 Kg,Quetta,100.0,114.6,130.0
+2026-11-26,23,Tomatoes,1 Kg,Khuzdar,100.0,131.04,150.0
+2026-11-26,23,Tomatoes,1 Kg,National,60.0,114.76,200.0
+2026-11-26,24,Sugar Refined,1 Kg,Bannu,135.0,135.0,135.0
+2026-11-26,24,Sugar Refined,1 Kg,Quetta,138.0,139.49,142.0
+2026-11-26,24,Sugar Refined,1 Kg,Khuzdar,140.0,141.65,145.0
+2026-11-26,24,Sugar Refined,1 Kg,National,130.0,139.52,150.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Bannu,230.0,230.0,230.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Quetta,250.0,264.83,280.0
+2026-11-26,25,Gur (Average Quality),1 Kg,Khuzdar,240.0,246.62,250.0
+2026-11-26,25,Gur (Average Quality),1 Kg,National,160.0,226.61,290.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Bannu,,60.0,60.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Quetta,70.0,70.0,70.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,Khuzdar,70.0,70.0,70.0
+2026-11-26,26,Salt Powdered (NATIONAL/SHAN),8E0a0c ghm P,National,60.0,62.43,80.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Bannu,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Quetta,380.0,380.0,380.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,Khuzdar,320.0,320.0,320.0
+2026-11-26,27,Chilies Powder NATIONAL 200 gm,PEaacckhet,National,320.0,372.39,380.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Bannu,450.0,450.0,450.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Quetta,400.0,414.89,430.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,Khuzdar,600.0,600.0,600.0
+2026-11-26,28,Garlic (Lehsun),1 Kg,National,200.0,424.51,700.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Bannu,447.0,447.0,447.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Quetta,469.0,469.0,469.0
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,Khuzdar,447.0,447.05,447.1
+2026-11-26,29,Tea Lipton Yellow Label 190 gm Pa,cEkeatch,National,447.0,465.35,469.42
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Bannu,300.0,300.0,300.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Quetta,370.0,384.88,400.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,Khuzdar,330.0,343.2,350.0
+2026-11-26,30,Cooked Beef at Average Hotel,Per Plate,National,200.0,325.93,450.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Bannu,130.0,130.0,130.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Quetta,180.0,194.76,210.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,Khuzdar,180.0,193.1,200.0
+2026-11-26,31,Cooked Daal at Average Hotel,Per Plate,National,130.0,179.16,260.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Bannu,50.0,56.46,60.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Quetta,90.0,90.0,90.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,Khuzdar,50.0,50.0,50.0
+2026-11-26,32,Tea Prepared Ordinary,Per Cup,National,50.0,67.33,90.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Bannu,260.0,260.0,260.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Quetta,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,Khuzdar,250.0,250.0,250.0
+2026-11-26,33,Cigarettes Capstan 20'S Packet,Each,National,240.0,253.27,270.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Bannu,700.0,700.0,700.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Quetta,700.0,773.52,850.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,Khuzdar,400.0,400.0,400.0
+2026-11-26,34,"Long Cloth 57"" Gul Ahmed/Al Karam",1 mtr,National,400.0,691.45,850.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Bannu,450.0,476.22,500.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Quetta,250.0,306.37,350.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,Khuzdar,350.0,372.77,400.0
+2026-11-26,35,Shirting (Average Quality),1 mtr,National,250.0,563.89,900.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Bannu,650.0,650.0,650.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Quetta,700.0,773.52,850.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,Khuzdar,400.0,400.0,400.0
+2026-11-26,36,Lawn Printed Gul Ahmed/Al Karam,1 mtr,National,400.0,682.96,900.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Bannu,250.0,250.0,250.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Quetta,220.0,239.44,260.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,Khuzdar,250.0,282.31,300.0
+2026-11-26,37,Georgette (Average Quality),1 mtr,National,200.0,324.62,550.0
+2026-11-26,38,Gents Sandal Bata,Pair,Bannu,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Quetta,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,Khuzdar,2499.0,2499.0,2499.0
+2026-11-26,38,Gents Sandal Bata,Pair,National,2499.0,2499.0,2499.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Bannu,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Quetta,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,Khuzdar,699.0,699.0,699.0
+2026-11-26,39,Gents Sponge Chappal Bata,Pair,National,699.0,699.0,699.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Bannu,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Quetta,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,Khuzdar,1499.0,1499.0,1499.0
+2026-11-26,40,Ladies Sandal Bata,Pair,National,1499.0,1499.0,1499.0
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Bannu,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Quetta,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,Khuzdar,7.76,7.76,7.76
+2026-11-26,41,Electricity Charges for Q1*,Per Unit,National,7.76,7.76,7.76
+2026-11-26,42,Gas Charges for Q1,MMBTU,Bannu,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Quetta,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,Khuzdar,2566.5,2566.5,2566.5
+2026-11-26,42,Gas Charges for Q1,MMBTU,National,2566.5,2566.5,2566.5
+2026-11-26,43,Firewood Whole,40 Kg,Bannu,1100.0,1132.37,1200.0
+2026-11-26,43,Firewood Whole,40 Kg,Quetta,1450.0,1524.25,1600.0
+2026-11-26,43,Firewood Whole,40 Kg,Khuzdar,1200.0,1232.45,1300.0
+2026-11-26,43,Firewood Whole,40 Kg,National,1050.0,1568.15,2500.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Bannu,300.0,300.0,300.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Quetta,350.0,350.0,350.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,Khuzdar,580.0,580.0,580.0
+2026-11-26,44,Energy Saver Philips 14 Watt,Each,National,240.0,402.11,580.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Bannu,130.0,130.0,130.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Quetta,150.0,154.92,160.0
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,Khuzdar,137.5,137.5,137.5
+2026-11-26,45,Sufi Washing Soap 250 gm Cake,Each,National,130.0,144.69,160.0
+2026-11-26,46,Match Box,Each,Bannu,5.0,5.0,5.0
+2026-11-26,46,Match Box,Each,Quetta,5.0,5.97,7.0
+2026-11-26,46,Match Box,Each,Khuzdar,5.0,5.0,5.0
+2026-11-26,46,Match Box,Each,National,5.0,6.35,7.0
+2026-11-26,47,Petrol Super,Per Litre,Bannu,318.6,318.6,318.6
+2026-11-26,47,Petrol Super,Per Litre,Quetta,315.43,315.43,315.43
+2026-11-26,47,Petrol Super,Per Litre,Khuzdar,315.34,315.4,315.43
+2026-11-26,47,Petrol Super,Per Litre,National,314.0,316.14,318.6
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Bannu,353.0,353.0,353.0
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Quetta,349.43,349.43,349.43
+2026-11-26,48,Hi-Speed Diesel,Per Litre,Khuzdar,350.73,350.73,350.73
+2026-11-26,48,Hi-Speed Diesel,Per Litre,National,348.0,350.2,353.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Bannu,5400.0,5400.0,5400.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Quetta,5900.0,6016.27,6100.0
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,Khuzdar,5251.5,5251.5,5251.5
+2026-11-26,49,LPG 11.67 kg Cylinder,Each,National,4785.0,5621.58,6550.0
+2026-11-26,50,Telephone Call Charges,Per Minu,Bannu,,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Quetta,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,Khuzdar,1.79,1.79,1.79
+2026-11-26,50,Telephone Call Charges,Per Minu,National,1.79,1.79,1.79
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Bannu,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Quetta,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,Khuzdar,136.02,136.02,136.02
+2026-11-26,51,Toilet Soap LIFEBUOY 115 gm,Each,National,116.17,133.27,136.02
