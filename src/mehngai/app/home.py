@@ -28,7 +28,9 @@ def latest_news(limit: int = 40) -> pd.DataFrame:
 
 @st.fragment(run_every="30m")
 def headline_strip() -> None:
-    st.html(style.news_ticker(latest_news(14)))
+    ticker = style.news_ticker(latest_news(14))
+    if ticker:
+        st.html(ticker)
 
 
 @st.fragment(run_every="30m")

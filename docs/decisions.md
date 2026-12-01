@@ -532,3 +532,18 @@ Massab: deploy the agent.
 | Time limits | Whole question ≤ 85 s (browser gives up at 100 s); main model 15 s, backup 30 s; a "busy" backup gets one more try, a hanging one doesn't; a failing main model is skipped for 10 minutes | Fail fast and predictably when Gemini is down. |
 | Explicit rewrite request | The rewrite request lists the banned words ("don't use any of these words or phrases, not even in a harmless sentence: …"); one wording in `agent.py`, published in `setup.json` for the Worker | Live, the backup model wrote "because" again after the vague request ("states a cause…"); with the words named it passed. |
 | Live check | 21 Oct: "Is the chana daal price rise this week normal?" on the live site: plain answer at once, AI explanation 10 s later, every number grounded (5%, Rs 300.29, 9.4 times, 0.5%, Rs 297.54, Rs 244.85) | End-to-end proof of the deployment. |
+
+---
+
+## Health check: a 2-week outage found and fixed (2026-12-01)
+
+Massab asked for a general health check after not touching the project for a while. Local clone was 41 days stale
+(last local commit 21 Oct); `git fetch` showed the automation had kept running on GitHub the whole time and had
+already caught up to the 26 Nov report by itself.
+
+| Decision | Choice | Reason |
+|---|---|---|
+| Finding | Every scheduled run from 13 Nov to 27 Nov (37 runs in a row) failed at the "Tests" step, which blocks both the commit and the deploy by design | Checked via the GitHub Actions API (`.../actions/workflows/.../runs?status=failure`) since `gh` wasn't on this machine. The guardrail worked exactly as intended — it just stayed tripped for two weeks. |
+| Root cause | `headline_strip()` in the Streamlit dashboard (`app/home.py`) called `st.html(style.news_ticker(...))` unconditionally; `news_ticker` returns `""` when there's no news, and Streamlit raises on an empty `body`. `data/mehngai.db` is gitignored, so CI rebuilds it from scratch every run, including a live fetch of the 6 news RSS feeds — if all of them come back empty on a run (as they apparently did on GitHub's runners for two weeks), the news table is genuinely empty and the dashboard test crashes | Reproduced locally: the local DB's news table was also empty, and `pytest` failed with the exact same `StreamlitMissingRequiredParameterError` the failure pattern implied. The self-recovery on 27 Nov (no code change, just "news reachable again") matches an external-feed outage rather than a logic bug in the pipeline itself. |
+| Fix | Guard it the same way `headlines_section()` already does: build the ticker string first, only call `st.html()` if it's non-empty | One line, no new behaviour when news is present; matches an existing pattern in the same file instead of inventing a new one. |
+| Not changed | Left `news.py`'s feed-fetch error handling as-is (silently keeps whatever rows it already has) | Minimal fix for the bug that actually broke; a feed-outage retry/alerting layer wasn't asked for and isn't needed to stop the crash. |

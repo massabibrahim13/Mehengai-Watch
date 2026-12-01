@@ -372,3 +372,24 @@ Worker only looks them up and the numbers are the Python ones.
 **Deployed (2026-10-21):** after re-logging Wrangler in to the project account. On the live site the plain answer
 shows at once and the AI explanation follows. Lesson from the live test: a guardrail that rejects is only half the
 job; the rewrite request must say exactly what to change (name the forbidden words), or the model repeats itself.
+
+## 2026-12-01 — health check after time away, a real bug found
+
+**Built:** nothing new; checked whether the weekly automation was still working after not touching the project for
+six weeks. It was — GitHub had kept running and had already caught up to the 26 Nov report on its own — but the
+GitHub Actions run history showed 37 scheduled runs in a row (13–27 Nov) had failed at the test step, which blocks
+both the commit and the deploy. Found the cause, fixed it, 145 tests pass.
+
+**Key concepts**
+- *The CI database is disposable:* `data/mehngai.db` is gitignored, so every run rebuilds it from the committed
+  CSVs plus a fresh live fetch (news, PBS). That's normally a feature (no stale state), but it means a run can see
+  a *genuinely* empty table that my own machine, with its longer-lived db, never would.
+- *A guardrail doing its job can look like an outage:* the tests existed to stop a bad publish, and they did —
+  for two weeks straight, correctly, because of one real crash, not a flaky test. "Red for two weeks" and "the
+  safety net is broken" are different problems; this was the first one.
+- *Checking GitHub Actions without `gh`:* the public REST API (`/repos/.../actions/runs`, `/workflows/<id>/runs`)
+  works unauthenticated for a public repo's run list and status, but the actual log text needs a sign-in — so I
+  could narrow it to "the Tests step, exit code 1" from the API, then had to reproduce the failure locally (same
+  empty-news state) to see the real traceback.
+
+**Next:** the full LangSmith experiment for the price agent is still the open item from Phase 9.
